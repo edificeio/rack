@@ -1,7 +1,7 @@
 {
   "name": "fr.wseduc~rack~${rackVersion}",
     "config": {
-      "main":"org.wseduc.rack.Rack",
+      "main":"fr.wseduc.rack.Rack",
       "port": 8031,
       "auto-redeploy": false,
       "app-name" : "Rack",
